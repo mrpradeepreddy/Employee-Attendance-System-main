@@ -1,0 +1,143 @@
+.filters-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 20px 45px -24px rgba(15, 23, 42, 0.25);
+  margin-bottom: 20px;
+}
+
+.filters-card h3 {
+  margin-bottom: 15px;
+  color: #1f2933;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 20px 45px -24px rgba(15, 23, 42, 0.25);
+}
+
+.summary-card h3 {
+  margin-bottom: 20px;
+  color: #1f2933;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.summary-item {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.summary-item.present {
+  background-color: #d4edda;
+}
+
+.summary-item.absent {
+  background-color: #f8d7da;
+}
+
+.summary-item.late {
+  background-color: #fff3cd;
+}
+
+.summary-item.half-day {
+  background-color: #ffeaa7;
+}
+
+.summary-label {
+  display: block;
+  font-size: 14px;
+  color: #7f8c8d;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.summary-value {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+  color: #1f2933;
+}
+
+@media (max-width: 768px) {
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Dark mode overrides ---------- */
+
+.dark .filters-card {
+  background: #020817;
+  border: 1px solid #1f2937;
+  box-shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.9);
+}
+
+.dark .filters-card h3 {
+  color: #e5e7eb;
+}
+
+.dark .filters-card label {
+  color: #9ca3af;
+}
+
+.dark .filters-card input,
+.dark .filters-card select {
+  background-color: #020617;
+  border: 1px solid #1f2937;
+  color: #e5e7eb;
+}
+
+.dark .summary-card {
+  background: #020817;
+  border: 1px solid #1f2937;
+  box-shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.9);
+}
+
+.dark .summary-card h3 {
+  color: #e5e7eb;
+}
+
+.dark .summary-item {
+  background-color: #020617;
+}
+
+.dark .summary-label {
+  color: #9ca3af;
+}
+
+.dark .summary-value {
+  color: #e5e7eb;
+}
+
+.dark .summary-item.present {
+  background-color: #14532d;
+}
+.dark .summary-item.absent {
+  background-color: #7f1d1d;
+}
+.dark .summary-item.late {
+  background-color: #78350f;
+}
+.dark .summary-item.half-day {
+  background-color: #854d0e;
+}

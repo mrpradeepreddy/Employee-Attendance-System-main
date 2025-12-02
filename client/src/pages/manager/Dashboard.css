@@ -1,0 +1,13 @@
+/* Manager Dashboard specific styles - inherits from App.css */
+
+.dashboard-card.present .value {
+  color: #10B981;
+}
+
+.dashboard-card.absent .value {
+  color: #EF4444;
+}
+
+.dashboard-card.late .value {
+  color: #F59E0B;
+}
